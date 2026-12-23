@@ -1,0 +1,15 @@
+# Testing Framework
+pytest==9.2.0
+pytest-html==4.2.0
+
+# Data Validation
+pandas==3.1.2
+numpy==2.5.5
+
+# Database Connectivity
+SQLAlchemy==2.1.10
+PyMySQL==1.2.4
+
+# Configuration
+PyYAML==6.0.5
+python-dotenv==1.2.4
